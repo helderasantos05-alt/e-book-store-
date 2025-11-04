@@ -1,0 +1,1 @@
+// Stripe checkout integrado com Supabase e SendGrid

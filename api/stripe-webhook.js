@@ -1,0 +1,1 @@
+// Webhook Stripe -> atualiza Supabase e envia e-mail via SendGrid

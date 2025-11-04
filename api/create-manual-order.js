@@ -1,0 +1,1 @@
+// Pedido manual salvo no Supabase

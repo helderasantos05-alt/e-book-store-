@@ -1,0 +1,1 @@
+// Gera link S3 temporário para e-book
